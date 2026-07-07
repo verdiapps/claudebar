@@ -51,6 +51,9 @@ final class SettingsStore {
     var showGraph: Bool {
         didSet { Self.defaults.set(showGraph, forKey: "showGraph") }
     }
+    var showPirate: Bool {
+        didSet { Self.defaults.set(showPirate, forKey: "showPirate") }
+    }
     var autoRefresh: Bool {
         didSet { Self.defaults.set(autoRefresh, forKey: "autoRefresh") }
     }
@@ -73,6 +76,7 @@ final class SettingsStore {
         showPercent = d.object(forKey: "showPercent") as? Bool ?? true
         showRemainingTime = d.object(forKey: "showRemainingTime") as? Bool ?? true
         showGraph = d.object(forKey: "showGraph") as? Bool ?? true
+        showPirate = d.object(forKey: "showPirate") as? Bool ?? true
         autoRefresh = d.object(forKey: "autoRefresh") as? Bool ?? true
         refreshInterval = RefreshInterval(rawValue: d.double(forKey: "refreshInterval")) ?? .thirtySeconds
         notifyAt80 = d.object(forKey: "notifyAt80") as? Bool ?? true

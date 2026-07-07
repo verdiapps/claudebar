@@ -12,6 +12,7 @@ struct SettingsView: View {
                         Text(style.example).tag(style)
                     }
                 }
+                Toggle("Show pirate", isOn: $settings.showPirate)
                 Toggle("Show percent", isOn: $settings.showPercent)
                 Toggle("Show time until reset", isOn: $settings.showRemainingTime)
                 Toggle("Show usage graph", isOn: $settings.showGraph)
